@@ -35,3 +35,7 @@ footer{max-width:760px;margin:0 auto;padding:16px 20px;color:var(--gri);font-siz
 .ozellikler b{color:var(--yesil)}
 .ozellikler p{margin:6px 0 0;font-size:15px;color:#3a3a3c}
 .armagan{text-align:center;font-family:"New York",ui-serif,Georgia,serif;font-style:italic;color:var(--gri);margin-top:32px}
+.ekranlar{background:var(--koyu);padding:0 0 32px}
+.serit{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;max-width:1240px;margin:0 auto}
+.serit img{flex:0 0 auto;width:min(230px,62vw);height:auto;border-radius:18px;scroll-snap-align:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media(min-width:1200px){.serit{justify-content:center}}
